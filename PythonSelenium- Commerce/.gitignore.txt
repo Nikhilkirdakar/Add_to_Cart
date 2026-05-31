@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+
+# Pytest Reports
+Reports/
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Selenium Screenshots
+Screenshots/
